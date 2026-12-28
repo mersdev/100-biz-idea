@@ -1,0 +1,2 @@
+# RentProof B007 — 100 business experiments
+Bilingual 48.45s English/46.66s Mandarin original paper-art Reel. RM500 is one rental shop's listed typical camera deposit, not a guarantee or market average. Example two batteries/one returned is hypothetical. Free tool creates a photo comparison record; no liability or deposit determination. [Tool](../../../ideas/B007-rentproof/) · [source](https://www.yewspace.my/how-rental-works).

@@ -100,6 +100,22 @@
       "waitlist_keyword": "WAIT B006",
       "waitlist_count": null,
       "willing_to_pay_count": null
+    },
+    {
+      "id": "B007",
+      "title": "RentProof",
+      "customer": "Camera and equipment rental shops",
+      "problem": "Before-return photos and accessory counts scattered across chats",
+      "description": "Capture before and after photos and record counts; review missing or uncertain items, copy a summary or export a self-contained photo inspection record. No liability or deposit determination.",
+      "date": "2026-12-29",
+      "status": "testing",
+      "url": "ideas/B007-rentproof/",
+      "reel": "reels/2026-12-29/rentproof/?lang=zh",
+      "instagram": null,
+      "resource_keyword": "租赁 / RENT",
+      "waitlist_keyword": "WAIT B007",
+      "waitlist_count": null,
+      "willing_to_pay_count": null
     }
   ],
   "archive": [
