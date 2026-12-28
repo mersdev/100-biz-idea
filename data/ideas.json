@@ -84,6 +84,22 @@
       "waitlist_keyword": "WAIT B005",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B006",
+      "title": "RenewCert",
+      "customer": "Industrial and safety training providers",
+      "problem": "Existing certificates scatter renewal dates across PDFs and photos",
+      "description": "Use local English OCR or selectable-text PDF, verify explicitly printed expiry dates against the source, then copy a 30/60/90-day follow-up list. No compliance decision or automatic message.",
+      "date": "2026-12-29",
+      "status": "testing",
+      "url": "ideas/B006-renewcert/",
+      "reel": "reels/2026-12-29/renewcert/?lang=zh",
+      "instagram": null,
+      "resource_keyword": "续期 / RENEW",
+      "waitlist_keyword": "WAIT B006",
+      "waitlist_count": null,
+      "willing_to_pay_count": null
     }
   ],
   "archive": [

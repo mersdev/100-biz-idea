@@ -1,0 +1,2 @@
+# RenewCert B006 — 100 Business Experiments
+A 46.39s Mandarin and 48.83s English original paper-art video. Training price is a single provider quotation, not a typical price or guaranteed sale. Tool reads explicit dates; manually verify source. [Free tool](../../../ideas/B006-renewcert/) · [LSPA](https://www.lifesavingpro.com.my/forklift-training/) · [MESH](https://meshct.com/safe-handling-forklift-trucks-refresher/).
