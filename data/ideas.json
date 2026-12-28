@@ -68,6 +68,22 @@
       "waitlist_keyword": "WAIT B004",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B005",
+      "title": "SlotSaver",
+      "customer": "Nail salons and appointment-based beauty studios",
+      "problem": "Last-minute cancellations leave booked staff and chairs idle",
+      "description": "Match vacant times with anonymous consenting waitlist clients by service, duration and availability. Avoid double assignments; export suggested matches. Future AI automation is not implemented.",
+      "date": "2026-12-28",
+      "status": "prototype",
+      "url": "ideas/B005-slotsaver/",
+      "reel": "reels/2026-12-28/slotsaver/?lang=zh",
+      "instagram": null,
+      "resource_keyword": "预约 / SLOT",
+      "waitlist_keyword": "WAIT B005",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [

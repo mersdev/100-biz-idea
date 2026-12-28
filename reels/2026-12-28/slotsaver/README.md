@@ -1,0 +1,2 @@
+# B005 SlotSaver
+28 Dec 2026: Timeo, Idle and EzFlow describe paid local appointment/recovery workflows, but actual willingness to pay for this specific add-on is unverified. Scenario RM80 minus RM20 variable cost = RM60 contribution; 5 cancellations × RM60=RM300 at risk; 3 actual completed visits × RM60=RM180 potential recovery. Free same-day anonymous consent-based matching and export, no actual booking/messages or AI.

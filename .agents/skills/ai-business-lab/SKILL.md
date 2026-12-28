@@ -40,3 +40,6 @@ The public site does not submit forms or collect personal data. The existing Ins
 - [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
 - [Latest Papercraft web-app skill](../papercraft-web-app/SKILL.md) and [publishing skill](../papercraft-instagram-publish/SKILL.md). These are snapshots based on upstream papercraft-daily on 2026-12-28. Read local latest copies every run.
 - `reels/2026-12-28/` contains two existing showcase reference Reels; neither counts as an AI business or paid validation.
+
+## Mandatory Unslop design and functional QA
+Read the latest [Unslop skill](https://github.com/heydamir/unslop/tree/main/skills/unslop) before each free-tool build (credit: Damir Sokolovsky, CC BY 4.0). Apply a clear reading order, one obvious next action, practical defaults and sample data, plain-language field labels, consistent spacing and restrained decorative elements. Prioritize useful, trustworthy results over ornament. Verify 390px phone and desktop layouts, touch and keyboard interaction, contrast, no horizontal scroll or overlaps, functional outputs against representative and edge-case inputs, and export behavior before publishing. Never use an attractive but nonfunctional mock-up as a free tool.
