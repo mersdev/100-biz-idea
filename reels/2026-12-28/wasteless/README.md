@@ -1,0 +1,2 @@
+# B004 WasteLess
+28 Dec 2026: Malaysian casual dining food loss study identified expired or stale stock among preparation-loss causes (limited pandemic-period sample), and StoreHub/COKOPOS document paid inventory tools. Hypothetical 10 cartons at RM7, use 3 daily for two days before cutoff, 4 × RM7=RM28 exposure. Not a safety approval. Free local FEFO cutoff and reorder planning; future AI demand forecast unbuilt.

@@ -52,6 +52,22 @@
       "waitlist_keyword": "WAIT B003",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B004",
+      "title": "WasteLess",
+      "customer": "Cafés, bakeries and small kitchens",
+      "problem": "Slow-moving stock may reach its cutoff date before use",
+      "description": "Forecast batch quantity and cost exposure, stock shortfalls and candidate replenishment using entered usage rates. Future AI demand forecast is unbuilt.",
+      "date": "2026-12-28",
+      "status": "prototype",
+      "url": "ideas/B004-wasteless/",
+      "reel": "reels/2026-12-28/wasteless/?lang=zh",
+      "instagram": null,
+      "resource_keyword": "库存 / STOCK",
+      "waitlist_keyword": "WAIT B004",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
