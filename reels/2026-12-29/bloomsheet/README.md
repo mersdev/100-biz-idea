@@ -1,0 +1,2 @@
+# BloomSheet B008 — 100 business experiments
+Original 52.79s English/46.77s Mandarin paper-art Reel. One Malaysian wedding provider lists packages starting above RM7k; not a typical fee or verified transaction. 12+24=36 stems is a synthetic demo. Free local tool extracts explicit rows and groups manually confirmed values. [Tool](../../../ideas/B008-bloomsheet/) · [Petik Bunga source](https://petikbunga.com/index.php/wedding.html).
