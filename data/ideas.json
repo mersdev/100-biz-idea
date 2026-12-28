@@ -4,9 +4,38 @@
   "daily_idea_count": 5,
   "target_businesses": 100,
   "target_monthly_revenue_per_business_myr": 2000,
-  "ideas": [],
+  "ideas": [
+    {
+      "id": "B001",
+      "title": "FeeMatch",
+      "customer": "Tuition & enrichment centres",
+      "problem": "Monthly fee records and bank transfers are hard to reconcile",
+      "description": "Reconcile anonymous codes and transfers; review duplicates, balances and exceptions. Future AI receipt reading is not implemented.",
+      "date": "2026-12-28",
+      "status": "prototype",
+      "url": "ideas/B001-feematch/",
+      "reel": "reels/2026-12-28/feematch/?lang=zh",
+      "instagram": null,
+      "resource_keyword": "学费 / FEE",
+      "waitlist_keyword": "WAIT B001",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
+    }
+  ],
   "archive": [
-    {"title":"促销订单翻倍，为什么反而赚更少？","series":"Marketing Lab","player":"reels/2026-12-28/marketing-discount-vs-gift/?lang=zh","tool":"reels/2026-12-28/marketing-discount-vs-gift/report.html","instagram":"https://www.instagram.com/papercraftbyying/reel/DhfsO61JT1d/"},
-    {"title":"第一次网卖，真的要先囤100件货吗？","series":"Market Validation","player":"reels/2026-12-28/validation-preorder-inventory/?lang=zh","tool":"reels/2026-12-28/validation-preorder-inventory/report.html","instagram":"https://www.instagram.com/papercraftbyying/reel/DhftU8epIRE/"}
+    {
+      "title": "促销订单翻倍，为什么反而赚更少？",
+      "series": "Marketing Lab",
+      "player": "reels/2026-12-28/marketing-discount-vs-gift/?lang=zh",
+      "tool": "reels/2026-12-28/marketing-discount-vs-gift/report.html",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhfsO61JT1d/"
+    },
+    {
+      "title": "第一次网卖，真的要先囤100件货吗？",
+      "series": "Market Validation",
+      "player": "reels/2026-12-28/validation-preorder-inventory/?lang=zh",
+      "tool": "reels/2026-12-28/validation-preorder-inventory/report.html",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhftU8epIRE/"
+    }
   ]
 }

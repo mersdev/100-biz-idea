@@ -1,0 +1,3 @@
+# FeeMatch
+Free browser-only exact-match tuition reconciliation. No AI OCR or backend; future receipt OCR/exception queue concept requires actual opted-in paid demand before production. Anonymous codes only; duplicate transaction IDs held out, unmatched and excess payments require human bank statement verification. CSV export. Sources checked 28 Dec 2026: https://communex.net/pricing, https://sdinnovia.my/, https://tuisyenx.com/en.
+User-friendly interface reviewed using Unslop (Damir Sokolovsky, CC BY 4.0): quiet warm neutral ledger, visible unmatched balance as the key moment, consistent spacing/labels, editable synthetic sample, mobile scrollable table, no account.

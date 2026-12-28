@@ -1,0 +1,2 @@
+# B001 FeeMatch
+28 Dec 2026: Communex, S-Dinnovia and TuisyenX show commercial tuition fee management products, not evidence of actual customer willingness to pay for this prototype. Hypothetical numbers RM150 × 100 = RM15,000; five unmatched × RM150 = RM750, needs review, not necessarily unpaid. Free browser-only exact-match prototype with duplicate and missing-code exceptions; future AI OCR concept unbuilt. Source links in player and free tool.
