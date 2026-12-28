@@ -10,7 +10,7 @@
       "title": "FeeMatch",
       "customer": "Tuition & enrichment centres",
       "problem": "Monthly fee records and bank transfers are hard to reconcile",
-      "description": "Reconcile anonymous codes and transfers; review duplicates, balances and exceptions. Future AI receipt reading is not implemented.",
+      "description": "Paste actual WhatsApp payment messages or scan transfer receipts locally; review student, amount and reference; confirm bank credit, see outstanding monthly fees and copy follow-up messages. No bank connection or automatic sending.",
       "date": "2026-12-28",
       "status": "testing",
       "url": "ideas/B001-feematch/",
