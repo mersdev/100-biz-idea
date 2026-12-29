@@ -18,6 +18,9 @@ Search actual public Malaysian or relevant market discussions and product/custom
 - Internal pricing hypothesis, customer count for RM2k MRR, estimated delivery/API/support costs, gross profit, human minutes per customer/month. Separate assumptions from actual data; no public paid offer until approved.
 - A concrete experiment: free useful result, real qualified interest, explicit waitlist, voluntary willingness-to-pay confirmation. Don't count likes, views or general comments as buyers.
 
+### Mandatory novelty screen before selecting the five ideas
+Apply the four-part [evidence-led novelty gate](../papercraft-web-app/SKILL.md#topic-selection-gate-evidence-led-novelty-owner-update-29-december-2026) to each shortlisted candidate as part of research: a useful unexpected discovery, challenged assumption, honest timely stakes, and claim-specific proof. Record the four answers and 0–2 scores; rank alongside demand, willingness to pay and automation feasibility. Prefer hypotheses at 7–8/8 with fully substantiated factual claims. An exciting hook is not proof of a paying market. The existing profitable small proven niche, functional free-tool and waitlist gates still apply.
+
 ## Step 2: Build only the smallest free frontend
 - Stable project IDs B001, B002... never reuse an ID. Each project uses `ideas/Bnnn-slug/index.html`; include a README with evidence, dated sources and supported workflow. Make it responsive, understandable, functional, keyboard-accessible and useful without submitting private information.
 - Update `data/ideas.json`, the public index, source dates and paths. Public metadata and aggregate unique counts only; do not put personal data, actual prospect usernames, private operational notes, references, credentials or unpublished files in this public repo.
