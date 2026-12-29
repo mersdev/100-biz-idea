@@ -1,0 +1,2 @@
+# FreightMargin B010 — 100 business experiments
+Synthetic shipment example, actual tool output verified: RM1200 freight + RM450 destination handling + RM100 documentation = RM1750 known charges, RM1600 selling quote gives known spread −RM150 before other costs. Actual supplier terms and scope need review; not live rates, verified profit, or a claim of current competitor bug. [Free tool](../../../ideas/B010-freightmargin/) · [Evidence and tests](../../../ideas/B010-freightmargin/README.md).
