@@ -132,6 +132,22 @@
       "waitlist_keyword": "WAIT B008",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B009",
+      "title": "PestPack",
+      "customer": "Commercial pest-control contractors",
+      "problem": "Repeated report references conceal missing planned-visit records at handover",
+      "description": "Paste planned visits and anonymous chat notes; reconcile explicit visit or job IDs, flag missing references, extra messages and uncertain notes, then copy/download follow-up list. No proof of visits or compliance.",
+      "date": "2026-12-29",
+      "status": "testing",
+      "url": "ideas/B009-pestpack/",
+      "reel": "reels/2026-12-29/pestpack/?lang=zh",
+      "instagram": null,
+      "resource_keyword": "虫控 / PEST",
+      "waitlist_keyword": "WAIT B009",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [

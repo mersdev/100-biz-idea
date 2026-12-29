@@ -1,0 +1,2 @@
+# PestPack B009 — 100 business experiments
+Original bilingual papercraft scenario, synthetic four planned visits and three incoming records (two for the same visit), two references missing and one repeated message. Exact browser example verified. No claim of actual customer activity, income, completed service or compliance. [Free tool](../../../ideas/B009-pestpack/) · [Research](../../../ideas/B009-pestpack/README.md).
