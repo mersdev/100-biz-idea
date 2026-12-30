@@ -196,6 +196,22 @@
       "waitlist_keyword": "WAIT B012",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B013",
+      "title": "LabHandoff",
+      "customer": "Independent dental laboratory administrators",
+      "problem": "Missing or conflicting administrative delivery dates and file status delay case handoffs",
+      "description": "Paste fictional or de-identified case notes and extract explicit dates and file status, flag conflicts and missing fields, copy admin clarification list. No patient data, clinical decisions, acceptance or file upload.",
+      "date": "2026-12-30",
+      "status": "testing",
+      "url": "ideas/B013-labhandoff/",
+      "reel": "reels/2026-12-30/labhandoff/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhkRYTjJVhI/",
+      "resource_keyword": "牙科 / LAB",
+      "waitlist_keyword": "WAIT B013",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
