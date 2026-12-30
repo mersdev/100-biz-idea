@@ -212,6 +212,22 @@
       "waitlist_keyword": "WAIT B013",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B014",
+      "title": "ClaimDiff",
+      "customer": "Construction subcontractors and QS administrators",
+      "problem": "Recurring differences between net claims and corresponding payment certificates are hard to explain",
+      "description": "Paste native selectable text with supported net MYR amounts; confirm the same basis, add documented differences, hold ambiguous/duplicate entries and copy clarification. Arithmetic only; not legal entitlement or payment confirmation.",
+      "date": "2026-12-30",
+      "status": "testing",
+      "url": "ideas/B014-claimdiff/",
+      "reel": "reels/2026-12-30/claimdiff/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhkTCF0pUgl/",
+      "resource_keyword": "工程款 / CLAIM",
+      "waitlist_keyword": "WAIT B014",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
