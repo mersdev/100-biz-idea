@@ -228,6 +228,22 @@
       "waitlist_keyword": "WAIT B014",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B015",
+      "title": "DeliveryCheck",
+      "customer": "Small hardware purchasers and warehouse/accounts teams",
+      "problem": "Partial deliveries and invoice quantities/rates may disagree",
+      "description": "Paste PO, confirmed receipts with distinct DO references, and invoice item lines. Compare exact SKU and units, flag duplicate or ambiguous rows, quantity above receipt and rate changes; copy supplier clarification. No automatic payments or e-invoice.",
+      "date": "2026-12-30",
+      "status": "testing",
+      "url": "ideas/B015-deliverycheck/",
+      "reel": "reels/2026-12-30/deliverycheck/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhkU4KmJLYc/",
+      "resource_keyword": "采购 / ORDER CHECK",
+      "waitlist_keyword": "WAIT B015",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
