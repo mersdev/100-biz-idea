@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "daily_idea_count": 5,
   "target_businesses": 100,
   "target_monthly_revenue_per_business_myr": 2000,
@@ -162,6 +162,22 @@
       "instagram": "https://www.instagram.com/papercraftbyying/reel/DhhdcQOJoGo/",
       "resource_keyword": "货运 / FREIGHT",
       "waitlist_keyword": "WAIT B010",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
+    },
+    {
+      "id": "B011",
+      "title": "PrintReady",
+      "customer": "Independent print shops",
+      "problem": "Customer PDF artwork can have wrong declared geometry or inadequate bleed",
+      "description": "Open native PDF locally, check page trim and bleed boxes against job specifications, flag pages for review, copy correction request. Does not inspect ink, image quality or fonts.",
+      "date": "2026-12-30",
+      "status": "testing",
+      "url": "ideas/B011-printready/",
+      "reel": "reels/2026-12-30/printready/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhkN-cpJ-9J/",
+      "resource_keyword": "印刷 / PRINT",
+      "waitlist_keyword": "WAIT B011",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
     }
