@@ -180,6 +180,22 @@
       "waitlist_keyword": "WAIT B011",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B012",
+      "title": "LinenLedger",
+      "customer": "Commercial laundries and hotel housekeeping",
+      "problem": "Pickup and return linen discrepancies are hard to reconcile before billing",
+      "description": "Paste pickup, returned and confirmed held quantities; compare supported item names, flag ambiguous and duplicate entries, separate excess and unexplained shortage, copy follow-up. No RFID or liability determination.",
+      "date": "2026-12-30",
+      "status": "testing",
+      "url": "ideas/B012-linenledger/",
+      "reel": "reels/2026-12-30/linenledger/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhkPsiBpBBT/",
+      "resource_keyword": "浴巾 / LAUNDRY",
+      "waitlist_keyword": "WAIT B012",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
