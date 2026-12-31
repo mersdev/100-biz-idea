@@ -308,6 +308,22 @@
       "waitlist_keyword": "WAIT B019",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B020",
+      "title": "StitchBatch",
+      "customer": "Commercial embroidery production coordinators",
+      "problem": "Wrong-size and duplicate native embroidery files can slip into batch handoff",
+      "description": "Open multiple native DST files locally, decode movement geometry and compare a single approved target size, flag exact byte duplicates, unsupported files or header discrepancies and copy review note. No machine or sew-out approval.",
+      "date": "2026-12-31",
+      "status": "testing",
+      "url": "ideas/B020-stitchbatch/",
+      "reel": "reels/2026-12-31/stitchbatch/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/Dhm1GKfJ4pI/",
+      "resource_keyword": "刺绣 / EMBROIDERY",
+      "waitlist_keyword": "WAIT B020",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
