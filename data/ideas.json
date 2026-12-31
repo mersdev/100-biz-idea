@@ -292,6 +292,22 @@
       "waitlist_keyword": "WAIT B018",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B019",
+      "title": "BoxMOQ",
+      "customer": "Packaging quotation desks and brand procurement teams",
+      "problem": "Per-design minimum order quantities inflate orders across product variants",
+      "description": "Paste positive explicit quantities and dimensions, compare separate printed variant MOQ with conditional neutral-box option, hold duplicated and incomplete lines, draft supplier clarification. No guarantee of shared specifications or actual quote.",
+      "date": "2026-12-31",
+      "status": "testing",
+      "url": "ideas/B019-boxmoq/",
+      "reel": "reels/2026-12-31/boxmoq/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/Dhm0PnYJGUK/",
+      "resource_keyword": "包装 / PACKAGING",
+      "waitlist_keyword": "WAIT B019",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
