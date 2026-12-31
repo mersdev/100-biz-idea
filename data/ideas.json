@@ -276,6 +276,22 @@
       "waitlist_keyword": "WAIT B017",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B018",
+      "title": "LogGap",
+      "customer": "Cold-storage quality and reporting administrators",
+      "problem": "Missing or duplicate logger rows can be hidden by reports and row totals",
+      "description": "Import one native single-channel timestamp and optional reading export; check exact expected intervals and flag absent, duplicate, invalid or off-grid records, then copy a source-reconciliation note. No food safety determination or live monitoring.",
+      "date": "2026-12-31",
+      "status": "testing",
+      "url": "ideas/B018-loggap/",
+      "reel": "reels/2026-12-31/loggap/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhmzNGbJloZ/",
+      "resource_keyword": "记录 / LOG",
+      "waitlist_keyword": "WAIT B018",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
