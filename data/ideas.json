@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "daily_idea_count": 5,
   "target_businesses": 100,
   "target_monthly_revenue_per_business_myr": 2000,
@@ -242,6 +242,22 @@
       "instagram": "https://www.instagram.com/papercraftbyying/reel/DhkU4KmJLYc/",
       "resource_keyword": "采购 / ORDER CHECK",
       "waitlist_keyword": "WAIT B015",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
+    },
+    {
+      "id": "B016",
+      "title": "CalPoint",
+      "customer": "Industrial QA and calibration procurement desks",
+      "problem": "A lab's accreditation alone does not establish the required pressure point is covered",
+      "description": "Paste native inquiry text and compare explicit pneumatic gauge-pressure points against two dated published high-range SAMM excerpts; hold ambiguous inputs and copy lab verification questions. No current-scope assurance or calibration decision.",
+      "date": "2026-12-31",
+      "status": "testing",
+      "url": "ideas/B016-calpoint/",
+      "reel": "reels/2026-12-31/calpoint/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhmxV3LpwA-/",
+      "resource_keyword": "校准 / CALIBRATION",
+      "waitlist_keyword": "WAIT B016",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
     }
