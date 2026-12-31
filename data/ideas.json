@@ -260,6 +260,22 @@
       "waitlist_keyword": "WAIT B016",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B017",
+      "title": "CylinderDays",
+      "customer": "Industrial gas distributor and rental accounts desks",
+      "problem": "Dated cylinder holdings need a rental-day reconciliation with ambiguous movement records held for review",
+      "description": "Paste dated serial dispatch and return text, clip supported intervals to billing period, multiply by user-confirmed contracted day rate, flag duplicates and exceptions and draft reconciliation. No actual billing or safety determination.",
+      "date": "2026-12-31",
+      "status": "testing",
+      "url": "ideas/B017-cylinderdays/",
+      "reel": "reels/2026-12-31/cylinderdays/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhmyZ_JpeYV/",
+      "resource_keyword": "气瓶 / CYLINDER",
+      "waitlist_keyword": "WAIT B017",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
