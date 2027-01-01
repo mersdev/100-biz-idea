@@ -356,6 +356,22 @@
       "waitlist_keyword": "WAIT B022",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B023",
+      "title": "LabelPair",
+      "customer": "Retail packaging artwork reviewers and small brand production teams",
+      "problem": "Different GTINs may both pass their checksum while one identifies the wrong product",
+      "description": "Compare approved master, linear and explicit 2D scan GTIN values after zero padding, verify check digits, highlight differing digits and copy proof review. No scanning, ownership or physical print certification.",
+      "date": "2027-01-01",
+      "status": "testing",
+      "url": "ideas/B023-labelpair/",
+      "reel": "reels/2027-01-01/labelpair/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhpWgSEJKV0/",
+      "resource_keyword": "条码 / BARCODE",
+      "waitlist_keyword": "WAIT B023",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
