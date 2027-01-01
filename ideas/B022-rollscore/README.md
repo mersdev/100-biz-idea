@@ -1,0 +1,2 @@
+# RollScore B022
+Textile QA independent local cross-check of submitted penalty-point totals and explicit dimension units. Testcoo's published 120yd ×45in, 22 points gives 14.6667 points/100yd²; a hypothetical 60yd same width gives 29.3333. The buyer sets limits. SBE public report demonstrates relevant workflow; eManage ERP already offers grading. No independent current local complaint verified or paying demand. Not an acceptance, sampling, inspection or standards compliance system. All processing local.
