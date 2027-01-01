@@ -388,6 +388,22 @@
       "waitlist_keyword": "WAIT B024",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B025",
+      "title": "TareCheck",
+      "customer": "Recycling and industrial weighbridge accounts desks",
+      "problem": "Received gross/tare/net ticket arithmetic and repeated IDs require review ahead of settlement",
+      "description": "Paste explicit ticket measurements in kg or t; compare gross minus tare to recorded net, hold duplicate and malformed records, copy review note. Not hardware control, settlement or fraud determination.",
+      "date": "2027-01-01",
+      "status": "testing",
+      "url": "ideas/B025-tarecheck/",
+      "reel": "reels/2027-01-01/tarecheck/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhpX5KYJed3/",
+      "resource_keyword": "地磅 / WEIGHBRIDGE",
+      "waitlist_keyword": "WAIT B025",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
