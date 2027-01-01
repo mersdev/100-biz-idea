@@ -1,0 +1,2 @@
+# RollNest B021
+A local deterministic quote check for identical rectangular signage jobs. Artworld supplies 1050/1270/1520 mm roll widths; public signmaker forum request for imposition quote calculation is dated, not proof of current local dissatisfaction. Bullard already offers single-roll calculation; compare two real supplier widths and optional material rates side-by-side before entering production. No material compatibility or print approval. No upload, authentication, tracking or checkout. Source links and test assumptions in the tool. Pilot only, no paying customer.
