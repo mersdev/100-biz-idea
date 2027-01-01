@@ -1,0 +1,2 @@
+# GateClock B024
+Forwarder dispatch queue from confirmed last-free and proposed return dates. Maersk Malaysia public 20' dry standard combined schedule provides a limited toggleable scenario: 7 free calendar days, progressive overdue rates RM80×3, RM100×4, RM130×6, then RM155. Day9 RM160, day11 RM340 under that schedule. Actual negotiated terms, different carriers, separate clocks and storage not computed. Existing carrier calculator and local operator guidance confirm problem category, not buyer demand. No live tracking, liability or invoice determination.
