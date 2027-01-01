@@ -340,6 +340,22 @@
       "waitlist_keyword": "WAIT B021",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B022",
+      "title": "RollScore",
+      "customer": "Textile importers and garment-factory QA desks",
+      "problem": "Unequal roll sizes can make identical defect point totals misleading",
+      "description": "Paste named roll dimensions with explicit units and assigned point totals; normalize to 100 yd² or m² against an entered buyer limit, hold malformed or duplicate names and copy a review note. Not material acceptance.",
+      "date": "2027-01-01",
+      "status": "testing",
+      "url": "ideas/B022-rollscore/",
+      "reel": "reels/2027-01-01/rollscore/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhpVx7fpOGL/",
+      "resource_keyword": "布卷 / FABRIC",
+      "waitlist_keyword": "WAIT B022",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
