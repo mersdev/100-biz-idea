@@ -372,6 +372,22 @@
       "waitlist_keyword": "WAIT B023",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B024",
+      "title": "GateClock",
+      "customer": "Freight forwarder import dispatch desks",
+      "problem": "Planned container empty returns can miss carrier-confirmed calendar-day deadlines",
+      "description": "Paste container aliases, confirmed last-free dates and planned returns; sort by deadline, flag late or missing data and optionally show a limited published Maersk 20ft dry tariff scenario. No actual carrier invoice or other storage charges.",
+      "date": "2027-01-01",
+      "status": "testing",
+      "url": "ideas/B024-gateclock/",
+      "reel": "reels/2027-01-01/gateclock/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhpXQYopkQQ/",
+      "resource_keyword": "货柜 / CONTAINER",
+      "waitlist_keyword": "WAIT B024",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
