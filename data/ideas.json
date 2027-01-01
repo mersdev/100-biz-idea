@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "daily_idea_count": 5,
   "target_businesses": 100,
   "target_monthly_revenue_per_business_myr": 2000,
@@ -322,6 +322,22 @@
       "instagram": "https://www.instagram.com/papercraftbyying/reel/Dhm1GKfJ4pI/",
       "resource_keyword": "刺绣 / EMBROIDERY",
       "waitlist_keyword": "WAIT B020",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
+    },
+    {
+      "id": "B021",
+      "title": "RollNest",
+      "customer": "Signage and vinyl sticker production quotation desks",
+      "problem": "Roll width changes the required material length for repeated rectangular sticker jobs",
+      "description": "Compare two usable roll widths, pasted repeated dimensions, actual margins, gaps, optional rotation and per-metre material price; copy an editable production enquiry. No production approval.",
+      "date": "2027-01-01",
+      "status": "testing",
+      "url": "ideas/B021-rollnest/",
+      "reel": "reels/2027-01-01/rollnest/?lang=zh",
+      "instagram": "https://www.instagram.com/papercraftbyying/reel/DhpU-GFpAsf/",
+      "resource_keyword": "卷材 / ROLL",
+      "waitlist_keyword": "WAIT B021",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
     }
