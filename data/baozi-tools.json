@@ -2,7 +2,7 @@
   "project": "Baozi 100 Useful Micro-Tools",
   "created": "2027-01-03 MYT",
   "target": "100 researched and verified standalone tools, prioritized for very small professional niches and an internal RM1,000/mo profit hypothesis (10 users x RM100 net).",
-  "state": "100 candidate hypotheses, five have concrete public pain signals, zero independently user-tested; not 100 validated businesses. Every corpus is a starting lead; verify individual file license and fitness before reuse. A corpus validates functionality, not demand.",
+  "state": "100 candidates; 5 have documented pain signals; T001 prototype code tested on two real public files (native browser test pending); zero independent user testing, zero confirmed revenue.",
   "rules": "One task, local file/input, usable output, no other app account or API. Actual complaints, free/paid alternatives, small unique twist, lawful public test assets, independent task testing, proposed price/cost economics and repeat usage before monetizing. Do not infer intent from stars or views. No scraping private files or unlicensed video/audio.",
   "candidates": [
     {
@@ -433,7 +433,7 @@
       "tool": "Batch compare STL numeric bounding boxes under inch/mm interpretations and flag mismatching customer-target dimensions.",
       "engine_source": "https://github.com/gdsestimating/dxf-parser",
       "public_corpus_lead": "https://github.com/mozman/ezdxf",
-      "status": "pain-source-confirmed; corpus candidate; testing/payment unverified",
+      "status": "prototype code and parser/DOM mock tested; native browser and independent user tests pending",
       "evidence": {
         "pain": [
           "https://github.com/Ultimaker/Cura/issues/5253",
@@ -441,9 +441,60 @@
         ],
         "note": "User-reported mixed unit batch import and potential 25.4x scaling. Existing slicer workarounds/fixes exist; pure batch preflight for customer orders, never infer units. Corpus: https://github.com/threejs/test-models (check per-model rights)."
       },
-      "prototype_id": null,
+      "prototype_id": "T001",
       "independent_testers": 0,
-      "confirmed_revenue_rm": 0
+      "confirmed_revenue_rm": 0,
+      "demo_url": "https://mersdev.github.io/100-biz-idea/tools/T001-fitcheck/",
+      "test_evidence": {
+        "public_files": [
+          {
+            "name": "slotted_disk.stl",
+            "format": "ASCII",
+            "triangles": 288,
+            "min": [
+              -0.4995945,
+              -0.5,
+              -0.18
+            ],
+            "max": [
+              0.4995945,
+              0.5,
+              0.04
+            ],
+            "extent": [
+              0.999189,
+              1,
+              0.22
+            ]
+          },
+          {
+            "name": "pr2_head_pan.stl",
+            "format": "Binary",
+            "triangles": 1000,
+            "min": [
+              -0.11051377654075623,
+              -0.16060833632946014,
+              -0.06534755229949951
+            ],
+            "max": [
+              0.14315080642700195,
+              0.16060833632946014,
+              0.07684382796287537
+            ],
+            "extent": [
+              0.2536645829677582,
+              0.3212166726589203,
+              0.14219138026237488
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://github.com/mrdoob/three.js/blob/dev/examples/models/stl/ascii/slotted_disk.stl",
+          "https://github.com/mrdoob/three.js/blob/dev/examples/models/stl/binary/pr2_head_pan.stl"
+        ],
+        "assertions": "confirmed inch vs mm match/mismatch, blank unit unknown, malformed file rejected; sample event test passed",
+        "native_browser_verified": false
+      }
     },
     {
       "candidate_id": "C033",
