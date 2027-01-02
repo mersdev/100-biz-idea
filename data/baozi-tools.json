@@ -2,7 +2,7 @@
   "project": "Baozi 100 Useful Micro-Tools",
   "created": "2027-01-03 MYT",
   "target": "100 researched and verified standalone tools, prioritized for very small professional niches and an internal RM1,000/mo profit hypothesis (10 users x RM100 net).",
-  "state": "100 candidates; 5 have documented pain signals; T001 prototype code tested on two real public files (native browser test pending); zero independent user testing, zero confirmed revenue.",
+  "state": "100 candidates; 5 have documented pain signals; T001 prototype verified live and offline Chromium using two real public files across 3 viewport sizes; zero independent user tests, zero confirmed revenue.",
   "rules": "One task, local file/input, usable output, no other app account or API. Actual complaints, free/paid alternatives, small unique twist, lawful public test assets, independent task testing, proposed price/cost economics and repeat usage before monetizing. Do not infer intent from stars or views. No scraping private files or unlicensed video/audio.",
   "candidates": [
     {
@@ -433,7 +433,7 @@
       "tool": "Batch compare STL numeric bounding boxes under inch/mm interpretations and flag mismatching customer-target dimensions.",
       "engine_source": "https://github.com/gdsestimating/dxf-parser",
       "public_corpus_lead": "https://github.com/mozman/ezdxf",
-      "status": "prototype code and parser/DOM mock tested; native browser and independent user tests pending",
+      "status": "prototype verified live and offline Chromium 320/390/1440px; independent test and WTP pending",
       "evidence": {
         "pain": [
           "https://github.com/Ultimaker/Cura/issues/5253",
@@ -493,8 +493,15 @@
           "https://github.com/mrdoob/three.js/blob/dev/examples/models/stl/binary/pr2_head_pan.stl"
         ],
         "assertions": "confirmed inch vs mm match/mismatch, blank unit unknown, malformed file rejected; sample event test passed",
-        "native_browser_verified": false
-      }
+        "native_browser_verified": true,
+        "browser_widths_px": [
+          320,
+          390,
+          1440
+        ],
+        "live_byte_verified": true
+      },
+      "reel_status": "not yet produced"
     },
     {
       "candidate_id": "C033",
