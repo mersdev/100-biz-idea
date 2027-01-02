@@ -2,6 +2,19 @@
 name: ai-business-lab
 description: Discover, prototype, and validate five different AI-enabled business opportunities each day, with free browser-only project showcases, sequential Reels, and genuine opt-in market evidence.
 ---
+# Current owner direction — Baozi 100 Useful Micro-Tools (2027-01-03)
+
+**This section supersedes the historical B-series business discovery directions below.** Preserve the historical demos and posts, but no more generic business idea Reels, speculative B2B pitch services, or cold outreach for this programme. 
+
+- Target **100 distinct standalone micro-tools** (actual tool IDs T001–T100), five per day at 16:00 MYT. See [research candidate backlog](../../../data/baozi-tools.json) (C IDs are *hypotheses*, not completed tools). Owner will help recruit internal testers and may assist with demos. 10 users at RM100 monthly contribution each is the working RM1k/month profit target, not a sales projection. No price or subscription until real usage evidence and authorized terms. Prioritize a narrow role/industry, recurring costly friction, tested demand, low support overhead, not broad traffic or AI hype.
+- Find public authentic pain evidence, existing paid/free workaround, and exact differentiating **small variation**. Inspect current GitHub/open-source model/library/skill, independently verify compatibility/license, and lawful public/alternative dataset or test fixtures (per-artifact rights; public does not imply free reuse). Distinguish pain evidence from dataset functionality and real WTP. 100 candidates in backlog, exact research and test evidence gates before promotion. Do not pad or treat any hypothesis as validated. Use original fixtures to supplement lawful public samples, clearly label them.
+- One input → one immediately useful transformed output, no login/account, other apps, APIs, backend, CDN runtime reliance, paid hosting or feature dependencies; use static HTML/CSS/JS + browser-local vendored licensed assets only, no uploads, and function offline once loaded where supported. Never depend on a downloadable copyrighted media source; process only user-owned/authorized media. No hidden telemetry, private repo secrets, simulated results or claimed AI where deterministic. Test realistic source files, errors, boundary cases, mobile and desktop, preserve originals and make failure paths honest. Native local file selection, copy/download, no mandatory sign-up. No promise of exact safety/compliance; no high-risk automation.
+- Use new `tools/Txxx-slug/index.html` plus README/source and testing notes, separate `data/baozi-tools.json` from `data/ideas.json`. Update candidate record status, real tested file count/results, demo link, eventually internal tester success/time/repeat use and voluntary willingness to pay, actual confirmed revenue and costs where known. No personal/customer data in public repository. Start with strong pain evidence; do not fabricate market size or WTP.
+- Produce one Reel per working verified tool, not a business concept. First 0–3 seconds show the actual pain/outcome and real input→output; demonstrate one precise benefit, offer actual working free tool for internal/voluntary public testing. Use latest papercraft app/publish skills, original #EADCBD stage and solid text without outlines, current voice, actual illustrated cover, 3 short/2 control through duration pilot, sequential verified publication and individual links. Old general business content remains archival. Other daily/marketing/location series unchanged; 21:00 review evaluates tool usage/testers distinctly from playback metrics.
+
+---
+
+## Historical B-series (archived operating instructions; no longer control new 16:00 tool selection)
 # 100 AI Business Lab
 
 ## Owner's latest operating decision (2026-12-28)
