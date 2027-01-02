@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "daily_idea_count": 5,
   "target_businesses": 100,
   "target_monthly_revenue_per_business_myr": 2000,
@@ -402,6 +402,22 @@
       "instagram": "https://www.instagram.com/papercraftbyying/reel/DhpX5KYJed3/",
       "resource_keyword": "地磅 / WEIGHBRIDGE",
       "waitlist_keyword": "WAIT B025",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
+    },
+    {
+      "id": "B026",
+      "title": "TurnGap",
+      "customer": "Short-stay cleaning coordinators",
+      "problem": "Same-day turnovers can exceed a single cleaner’s time window",
+      "description": "Paste anonymized booking windows, cleaning durations and travel buffer; identify infeasible schedules, duplicate or missing notes, and copy a coordination brief. Not live traffic, dispatch or booking.",
+      "date": "2027-01-02",
+      "status": "testing",
+      "url": "ideas/B026-turngap/",
+      "reel": "reels/2027-01-02/turngap/?lang=zh",
+      "instagram": "https://www.instagram.com/reel/Dhr_akIJwuy/",
+      "resource_keyword": "清洁排程 / CLEANING",
+      "waitlist_keyword": "WAIT B026",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
     }
