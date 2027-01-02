@@ -436,6 +436,22 @@
       "waitlist_keyword": "WAIT B027",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B028",
+      "title": "Headcount",
+      "customer": "Event catering coordinators",
+      "problem": "Late guest changes and already-included special meals require a clear final-count confirmation",
+      "description": "Paste original and revised anonymous headcount notes, reconcile included vegetarian meals, flag contract minimum and change cutoff. Copy a confirmation draft. Not an order change or food-safety advice.",
+      "date": "2027-01-02",
+      "status": "testing",
+      "url": "ideas/B028-headcount/",
+      "reel": "reels/2027-01-02/headcount/?lang=zh",
+      "instagram": "https://www.instagram.com/reel/DhsCs7lJm-p/",
+      "resource_keyword": "餐数 / HEADCOUNT",
+      "waitlist_keyword": "WAIT B028",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
