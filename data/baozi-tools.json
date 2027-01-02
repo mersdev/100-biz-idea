@@ -2,7 +2,7 @@
   "project": "Baozi 100 Useful Micro-Tools",
   "created": "2027-01-03 MYT",
   "target": "100 researched and verified standalone tools, prioritized for very small professional niches and an internal RM1,000/mo profit hypothesis (10 users x RM100 net).",
-  "state": "100 candidates; 5 have documented pain signals; T001 prototype verified live and offline Chromium using two real public files across 3 viewport sizes; zero independent user tests, zero confirmed revenue.",
+  "state": "100 candidate hypotheses; 5 have documented pain signals; 1 verified standalone web-app and matching tested Agent Skill pair (T001). Independent user testing/WTP and paid revenue remain zero confirmed.",
   "rules": "One task, local file/input, usable output, no other app account or API. Actual complaints, free/paid alternatives, small unique twist, lawful public test assets, independent task testing, proposed price/cost economics and repeat usage before monetizing. Do not infer intent from stars or views. No scraping private files or unlicensed video/audio.",
   "candidates": [
     {
@@ -501,7 +501,14 @@
         ],
         "live_byte_verified": true
       },
-      "reel_status": "not yet produced"
+      "reel_status": "not yet produced",
+      "skill": {
+        "name": "baozi-fitcheck",
+        "repository_url": "https://github.com/mersdev/100-biz-idea/tree/main/skills/baozi-fitcheck",
+        "download_url": "https://mersdev.github.io/100-biz-idea/tools/T001-fitcheck/baozi-fitcheck.zip",
+        "runtime": "Python 3.9+ standard library; terminal-enabled Agent Skills-compatible environment",
+        "tests": "Agent Skill frontmatter validated; 4 unit tests, two real STL files, confirmed match/mismatch, unreadable batch continuation passed; no independent LLM or buyer testing yet."
+      }
     },
     {
       "candidate_id": "C033",

@@ -4,6 +4,8 @@ description: Discover, prototype, and validate five different AI-enabled busines
 ---
 # Current owner direction — Baozi 100 Useful Micro-Tools (2027-01-03)
 
+**02:42 MYT clarification:** every single-purpose local web app must also be an independently runnable Agent Skill, with clearly scoped `SKILL.md`, explicit decision rules and pass criteria, self-contained deterministic local script(s) where useful, and empirical tests verified on realistic authorized data. Store packages in `skills/baozi-<slug>/` and provide a same-origin downloadable ZIP from the app. Required runtimes must be disclosed and no other app account/API required. Keep the UI clean, accessible, mobile-friendly, immediately useful, and give a simple example prompt. Test both app and skill, update ledger, do not count the paired versions twice. First T001 FitCheck is the reference implementation.
+
 **This section supersedes the historical B-series business discovery directions below.** Preserve the historical demos and posts, but no more generic business idea Reels, speculative B2B pitch services, or cold outreach for this programme. 
 
 - Target **100 distinct standalone micro-tools** (actual tool IDs T001–T100), five per day at 16:00 MYT. See [research candidate backlog](../../../data/baozi-tools.json) (C IDs are *hypotheses*, not completed tools). Owner will help recruit internal testers and may assist with demos. 10 users at RM100 monthly contribution each is the working RM1k/month profit target, not a sales projection. No price or subscription until real usage evidence and authorized terms. Prioritize a narrow role/industry, recurring costly friction, tested demand, low support overhead, not broad traffic or AI hype.
