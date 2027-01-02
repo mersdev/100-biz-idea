@@ -468,6 +468,22 @@
       "waitlist_keyword": "WAIT B029",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B030",
+      "title": "ShiftProof",
+      "customer": "Contracted service billing administrators",
+      "problem": "Duplicate or overlapping overnight time notes can distort recorded hours",
+      "description": "Paste anonymous aliases, dates and explicit overnight times; flag repeated, overlapping or malformed shifts, compare reviewed time spans with entered billed hours and copy clarification. No payroll, actual billing or fraud determination.",
+      "date": "2027-01-02",
+      "status": "testing",
+      "url": "ideas/B030-shiftproof/",
+      "reel": "reels/2027-01-02/shiftproof/?lang=zh",
+      "instagram": "https://www.instagram.com/reel/DhsFplrp3SG/",
+      "resource_keyword": "工时单 / TIMESHEET",
+      "waitlist_keyword": "WAIT B030",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
