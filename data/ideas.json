@@ -452,6 +452,22 @@
       "waitlist_keyword": "WAIT B028",
       "waitlist_count": 0,
       "willing_to_pay_count": 0
+    },
+    {
+      "id": "B029",
+      "title": "SignBrief",
+      "customer": "Specialty signage quotation desks",
+      "problem": "Native signage requests omit units, materials, images or access details",
+      "description": "Paste an anonymous WhatsApp enquiry, extract explicit fields, edit location, dimensions with units, type and material, artwork and photo status and access. Copy a concise clarification; no pricing or installation advice.",
+      "date": "2027-01-02",
+      "status": "testing",
+      "url": "ideas/B029-signbrief/",
+      "reel": "reels/2027-01-02/signbrief/?lang=zh",
+      "instagram": "https://www.instagram.com/reel/DhsEXK3JEX9/",
+      "resource_keyword": "招牌 / SIGNAGE",
+      "waitlist_keyword": "WAIT B029",
+      "waitlist_count": 0,
+      "willing_to_pay_count": 0
     }
   ],
   "archive": [
