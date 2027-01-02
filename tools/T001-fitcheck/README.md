@@ -1,0 +1,15 @@
+# T001 FitCheck · 3D printing service bureaus
+
+**Problem:** STL geometry is unitless. Customer files exported with mixed units may be interpreted inconsistently; printed dimensions could differ by 25.4× if inch coordinates are treated as millimetres. No automatic guessing. Existing slicers have unit workflows and some issues have been fixed, so our proposed differentiator is a zero-install multi-file quote-desk preflight with explicit units, expected dimensions, report, and no dependencies on another app or service.
+
+**Actual user pain** (checked 2027-01-03): [Cura issue 5253](https://github.com/Ultimaker/Cura/issues/5253), [BambuStudio issue 13280](https://github.com/bambulab/BambuStudio/issues/13280). These are observed issue reports, not current incidence estimates or willingness-to-pay proof. [Three.js STLLoader](https://github.com/mrdoob/three.js/blob/dev/examples/jsm/loaders/STLLoader.js) is an existing MIT-licensed code reference; FitCheck uses an independent vanilla JavaScript parser, no external library or service during use.
+
+## Actual validation
+- Two upstream example models were inspected directly, without redistributing them: [ASCII slotted_disk](https://github.com/mrdoob/three.js/blob/dev/examples/models/stl/ascii/slotted_disk.stl), blob d815c2bba7ccb8ad964025e9722c857144b5a87e, 288 triangles, raw XYZ bounds 0.999189 × 1 × 0.22; [binary pr2_head_pan](https://github.com/mrdoob/three.js/blob/dev/examples/models/stl/binary/pr2_head_pan.stl), blob 600b28e99eea887cc96ba65094e0ec490eb211f2, 1,000 triangles, raw extents 0.2536645829677582 × 0.3212166726589203 × 0.14219138026237488. Raw units unspecified.
+- Unit confirmation, inch-to-mm match, mm mismatch and invalid byte array rejection assertions passed in JavaScript runtime. Built-in original synthetic sample 2 × 2 × 1 raw units; expected 50.8 × 50.8 × 25.4 mm. DOM event mock: blank unit stays unknown, mm mismatch, in match; syntax check passed.
+- Browser and mobile file chooser not yet independently verified; this is a prototype for internal testing, not a production-ready guarantee.
+
+## Test with 5–10 genuine print-shop operators
+Use 3–5 authorized actual jobs per participant. Compare time required to confirm dimensions before quoting against their present workflow, count correct mismatches caught, false warnings, unconfirmed cases, and repeated use over two weeks. Ask if they would willingly pay for this rather than using their slicer or existing free solution. The long-term hypothesis is RM100/month contribution × 10 retained paying users = RM1k/month profit before any additional fixed costs; product usefulness, pricing, support cost and recurring demand are unverified. No price published, no revenue.
+
+No uploads, accounts, other apps, API or backend. Max 12 files 15 MB each, standard ASCII/binary STL only. Axis-aligned bounds from provided vertices, not print orientation, part fit, mesh repair, machine safety or production certification. No external assets loaded and original files untouched.
